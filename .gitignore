@@ -1,0 +1,17 @@
+.vs/
+.vscode/
+*.user
+
+build/
+build-x64/
+build-x86/
+build-linux/
+build-flatpak/
+.flatpak-builder/
+dist/
+
+vendor/wx
+vendor/vcpkg
+vendor/linux
+vendor/linux-src
+vendor/tools

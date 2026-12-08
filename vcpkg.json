@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "name": "niixtorrent",
+  "version-string": "2.0.0",
+  "description": "NiiX Torrent - a fast, lightweight BitTorrent client built on libtorrent.",
+  "supports": "(windows & !uwp) | linux",
+  "builtin-baseline": "495a4b641d9d16a5c3f9fda6e1f34cba8785db75",
+  "dependencies": [
+    "fmt",
+    {
+      "name": "libtorrent",
+      "default-features": false
+    },
+    "nlohmann-json",
+    "openssl",
+    "sqlite3"
+  ]
+}
